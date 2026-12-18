@@ -12,5 +12,6 @@ Fundación Karime Ángel de Coatzacoalcos, A. C. · *Abrazando el duelo, transfo
 - `Tema_05_presentacion.html`: Tema 5 · Mitos que lastiman
 - `Tema_06_presentacion.html`: Tema 6 · Lo que sí sabemos del suicidio
 - `Tema_07_presentacion.html`: Tema 7 · ¿Por qué?
+- `Tema_08_presentacion.html`: Tema 8 · La culpa
 
 Todo es gratuito. Lo que cada persona escribe se guarda solo en su celular.
