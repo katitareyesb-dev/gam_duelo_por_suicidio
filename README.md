@@ -14,5 +14,6 @@ Fundación Karime Ángel de Coatzacoalcos, A. C. · *Abrazando el duelo, transfo
 - `Tema_07_presentacion.html`: Tema 7 · ¿Por qué?
 - `Tema_08_presentacion.html`: Tema 8 · La culpa
 - `Tema_09_presentacion.html`: Tema 9 · Rabia, traición y abandono
+- `Tema_10_presentacion.html`: Tema 10 · Vergüenza y estigma
 
 Todo es gratuito. Lo que cada persona escribe se guarda solo en su celular.
