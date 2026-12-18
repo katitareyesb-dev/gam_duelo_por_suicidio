@@ -1,2 +1,10 @@
-# gam_duelo_por_suicidio
-Temas del GAM por suicidio
+# GAM Duelo por Suicidio · No camines en soledad
+
+Presentaciones interactivas del Grupo de Ayuda Mutua para personas en duelo por suicidio.
+
+Fundación Karime Ángel de Coatzacoalcos, A. C. · *Abrazando el duelo, transformando vidas*
+
+- `index.html`: menú de temas
+- `Tema_01_presentacion.html`: Tema 1 · No estás solo
+
+Todo es gratuito. Lo que cada persona escribe se guarda solo en su celular.
