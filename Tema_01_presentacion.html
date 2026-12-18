@@ -497,7 +497,7 @@ function SC_flower(x,y,r,col,cen){var s='';for(var i=0;i<6;i++){var a=i*60*Math.
 /* ---- viñeta 1: acurrucada ---- */
 function SC_sad(cx,cy,R){var HR='#4B3021',SW='#F7F2EB',SWd='#E2D8CA',PN='#7C8DB3',PNd='#66769C',SK='#F0CBB3';
  var o='<g class="p1"><defs><clipPath id="cv1"><circle cx="'+cx+'" cy="'+cy+'" r="'+R+'"/></clipPath><radialGradient id="bg1" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#F1F4F7"/><stop offset="1" stop-color="#D3DEE6"/></radialGradient></defs>'+
- '<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="url(#bg1)"/><g clip-path="url(#cv1)"><g transform="translate('+(cx-60)+' '+(cy-60)+')">'+
+ '<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="url(#bg1)"/><g clip-path="url(#cv1)"><g transform="translate('+cx+' '+cy+') scale('+(R/64).toFixed(3)+') translate(-60 -60)">'+
  '<g transform="translate(9 4) scale(.86)">'+'<path d="M10 84 C2 56 22 30 48 34 C58 16 92 16 104 38 C120 46 122 76 110 94 C96 104 30 106 10 84 Z" fill="#EAD9DF" opacity=".75"/>'+
  /* hojas grandes detrás */
  SC_leaf(8,118,64,14,-78,'#86A8BC','#5F8399')+SC_leaf(2,110,52,12,-50,'#A6C0CE','#7C9BAE')+SC_leaf(20,118,48,10,-102,'#7397AD','#557A91')+SC_stem(14,118,70,-6,'#7397AD',4,'#A6C0CE')+
@@ -525,7 +525,7 @@ function SC_sad(cx,cy,R){var HR='#4B3021',SW='#F7F2EB',SWd='#E2D8CA',PN='#7C8DB3
  '</g></g></g><circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="none" stroke="#C9D5DE" stroke-width="1.5"/></g>';return o}
 /* ---- viñeta 2: serena ---- */
 function SC_calm(cx,cy,R){var o='<g class="p2"><defs><clipPath id="cv2"><circle cx="'+cx+'" cy="'+cy+'" r="'+R+'"/></clipPath><radialGradient id="bg2" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="#FFF8E4"/><stop offset="1" stop-color="#F5E6C4"/></radialGradient></defs>'+
- '<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="url(#bg2)"/><g clip-path="url(#cv2)"><g transform="translate('+(cx-60)+' '+(cy-60)+')">'+
+ '<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="url(#bg2)"/><g clip-path="url(#cv2)"><g transform="translate('+cx+' '+cy+') scale('+(R/64).toFixed(3)+') translate(-60 -60)">'+
  '<circle class="glow2" cx="60" cy="48" r="40" fill="#FBE3A0" opacity=".55"/>'+
  /* plantas y flores */
  SC_leaf(10,96,40,10,-70,'#7FA38A','#5F8A6E')+SC_leaf(4,80,34,9,-40,'#94B59C')+SC_leaf(16,120,46,11,-95,'#6E9479','#557C62')+SC_stem(22,118,62,-14,'#6E9479',4,'#94B59C')+
@@ -557,11 +557,11 @@ function SC_calm(cx,cy,R){var o='<g class="p2"><defs><clipPath id="cv2"><circle 
  '</g></g><circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="none" stroke="#EAD3A0" stroke-width="1.5"/></g>';return o}
 
 
-function scaleHTML(k){var P=[[48,214],[109,206],[170,200],[231,194],[292,186]],cols=['#8FA5B8','#A7B1AE','#CDB98A','#E2B456','#EEA235'];
+function scaleHTML(k){var P=[[138,218],[159,190],[180,162],[201,134],[222,106]],cols=['#8FA5B8','#A7B1AE','#CDB98A','#E2B456','#EEA235'];
  function flower(x,y,c,i){var g='<g class="lv" data-i="'+i+'" tabindex="0" role="button" aria-label="'+LV[i]+'"><circle class="glow" cx="'+x+'" cy="'+y+'" r="22" fill="'+c+'" opacity="0"/><circle cx="'+x+'" cy="'+y+'" r="20" fill="transparent"/><g class="fl" style="transform-origin:'+x+'px '+y+'px">';
   for(var j=0;j<5;j++){var a=j*72*Math.PI/180,px=x+Math.sin(a)*8.5,py=y-Math.cos(a)*8.5;g+='<ellipse cx="'+px.toFixed(1)+'" cy="'+py.toFixed(1)+'" rx="7" ry="9.5" transform="rotate('+(j*72)+' '+px.toFixed(1)+' '+py.toFixed(1)+')" fill="'+c+'" opacity=".9"/>'}
   return g+'<circle cx="'+x+'" cy="'+y+'" r="5" fill="#fff" stroke="'+c+'" stroke-width="2"/></g></g>'}
- var h='<div class="scale mine" data-k="'+k+'"><svg viewBox="0 0 340 250" role="img" aria-label="Escala de cómo te sientes, de muy mal a tranquilo">'+'<defs><linearGradient id="trk" x1="0" x2="1"><stop offset="0" stop-color="#8FA5B8"/><stop offset="1" stop-color="#EEA235"/></linearGradient></defs>'+'<path d="M30 220 C110 206 200 200 310 180" fill="none" stroke="url(#trk)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9" opacity=".75"/>'+SC_sad(76,82,66)+SC_calm(264,82,66)+'<text x="76" y="166" text-anchor="middle" class="vl">Muy mal</text><text x="264" y="166" text-anchor="middle" class="vl">Tranquilo</text>';
+ var h='<div class="scale mine" data-k="'+k+'"><svg viewBox="0 0 340 268" role="img" aria-label="Escala de cómo te sientes, de muy mal a tranquilo">'+'<defs><linearGradient id="trk" x1="0" x2="1"><stop offset="0" stop-color="#8FA5B8"/><stop offset="1" stop-color="#EEA235"/></linearGradient></defs>'+'<path d="M124 236 C150 206 168 182 186 156 S216 112 236 92" fill="none" stroke="url(#trk)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9" opacity=".75"/>'+SC_sad(60,198,54)+SC_calm(282,66,54)+'<text x="60" y="266" text-anchor="middle" class="vl">Muy mal</text><text x="282" y="134" text-anchor="middle" class="vl">Tranquilo</text>';
  P.forEach(function(p,i){h+=flower(p[0],p[1],cols[i],i)});
  h+='</svg><div class="lvl"><span class="w">Toca una flor</span></div></div>';return h}
 function bindScale(root){root.querySelectorAll('.scale').forEach(function(sc){var k=sc.dataset.k,cur=g(k);
